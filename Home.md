@@ -6,7 +6,24 @@ reposicionamiento de fármacos llamado DRUGVI usa este enlace web [link](http://
 ![DRUGVI start](./images/ini.png)
 
 
-## DRUGVI structure
+## Arquitecture
+
+DRUGVI tiene la siguiente estructura:
+
+![DRUGVI Arquitecture software](./images/arquitecture.png)
+
+
+## Arquitecture software
+
+![DRUGVI arquitecture](./images/arquitecture_software.png)
+
+
+## Diagram entity–relationship
+
+![DRUGVI entity–relationship](./images/diagram_entity_relation.png)
+
+
+## Estructura de la web
 
 En la primera página puedes ver un menú principal (1) y un botón "?" (2) para más información y la pantalla central (3) donde se muestra la información.
 
