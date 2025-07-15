@@ -1,1 +1,1 @@
-[< Previous](./ 'Introducction') | [> Next](./SelectedNode 'SelectedNode')
+[< Previous](./Pathways 'Pathways') | [> Next](./DiseaseMap 'DiseaseMap')
