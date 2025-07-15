@@ -9,3 +9,5 @@ reposicionamiento de fármacos llamado DRUGVI usa este enlace web [link](http://
 En la primera página puedes ver un menú principal (1) y un botón "?" (2) para más información y la pantalla central (3) donde se muestra la información.
 
 ![DRUGVI number](./images/ini_number.png)
+
+[< Previous](./Home 'Introducction') | [> Next](./Search 'Search')
