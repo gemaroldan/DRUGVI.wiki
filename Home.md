@@ -10,4 +10,4 @@ En la primera página puedes ver un menú principal (1) y un botón "?" (2) para
 
 ![DRUGVI number](./images/ini_number.png)
 
-[< Previous](./Home 'Introducction') | [> Next](./Pathways 'Pathways')
+ [> Next](./Pathways 'Pathways')
