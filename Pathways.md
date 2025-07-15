@@ -1,1 +1,0 @@
-[< Previous](./Home 'Introducction') | [> Next](./Pathways 'Pathways')
