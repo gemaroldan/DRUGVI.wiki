@@ -1,8 +1,8 @@
 Table of contents:
 
-[Home](./Home)
+[Home](./)
 
-1. [Introduction](./)
+1. [Introduction](./Introducction)
 
    1.1 [DRUGVI structure](./#DRUGVI-structure)
      
