@@ -4,7 +4,7 @@ Table of contents:
 
 1. [Introduction](./Introducction)
 
-   1.1 [DRUGVI structure](./#DRUGVI-structure)
+   1.1 [DRUGVI structure](./Introducction#structure)
      
 2. [Pathways](./Pathways)
 
