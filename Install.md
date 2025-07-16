@@ -37,7 +37,8 @@ Resumen de enlaces:
 
 * Interfaz Web: http://[IP_PUBLICA]:3000
 
-![DRUGVI interfaz](./images/interface.png)
+![DRUGVI interfaz](././images/ini.png)
+
 
 * API:  http://[IP_PUBLICA]:5000
 
