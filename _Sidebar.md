@@ -2,6 +2,8 @@ Table of contents:
 
 [Home](./)
 
+[User manual](./Introducction)
+
 1. [Introduction](./Introducction)
 
    1.1 [DRUGVI structure](./Introducction#structure)
@@ -25,3 +27,9 @@ Table of contents:
 6. [About](./About)
 
 7. [Information](./Information)
+
+[Installation manual](./Install)
+
+[Data upload manual](./Upload)
+
+
