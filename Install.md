@@ -7,7 +7,11 @@ Asegúrate de no dejar valores vacíos en producción.
 
 ### Despliegue y Dockerización
 
-docker-compose.yml: Orquesta los servicios de neo4j y la aplicación, monta volúmenes para persistencia de datos y código, y gestiona redes internas.
+Para facilitar la instalación se ha utilizado docker compose. En el fichero **docker-compose.yml** levanta la aplicación web, los servicios web, la base de datos, monta los volúmenes para persistencia de datos y código y gestiona redes internas.
+
+
+
+
 
 ### Levantar la Aplicación
 Para levantar el sistema completo con Docker, ejecuta el siguiente comando desde la raíz del proyecto:
