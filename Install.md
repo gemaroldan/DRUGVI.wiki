@@ -3,6 +3,10 @@
 ### Archivo .env
 Para ejecutar correctamente el sistema, crea un archivo .env en la raíz del proyecto con las siguientes variables:
 
+
+![DRUGVI fichero .env](./images/env.png)
+
+
 Asegúrate de no dejar valores vacíos en producción. 
 
 ### Despliegue y Dockerización
@@ -10,7 +14,7 @@ Asegúrate de no dejar valores vacíos en producción.
 Para facilitar la instalación se ha utilizado docker compose. En el fichero **docker-compose.yml** levanta la aplicación web, los servicios web, la base de datos, monta los volúmenes para persistencia de datos y código y gestiona redes internas.
 
 
-
+![DRUGVI fichero docker-compose](./images/docker-compose.png)
 
 
 ### Levantar la Aplicación
@@ -31,10 +35,17 @@ En cuanto a la base de datos Neo4j, su visor web 7474 solo estará disponible de
 
 Resumen de enlaces:
 
-* Interfaz Web: http://[IP_PUBLICA]:5000
-* API: http://[IP_PUBLICA]:3000
+* Interfaz Web: http://[IP_PUBLICA]:3000
+
+![DRUGVI interfaz](./images/interface.png)
+
+* API:  http://[IP_PUBLICA]:5000
+
+![DRUGVI api](./images/api.png)
+
 * Base de datos: http://[IP_PRIVADA]:7474/browser/ 
 
+![DRUGVI base de datos](./images/database.png)
 
 
 
