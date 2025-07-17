@@ -11,7 +11,7 @@ Dispone de una x junto al nombre del nodo, para desmarcarlo como seleccionado.
 
 La aplicación recopila información procedente de diversas bases de datos biomédicas. Para cada nodo del grafo, se muestran **enlaces directos a dichas bases de datos mediante sus identificadores**, lo que permite al usuario acceder a información complementaria y detallada. Solo se ha conservado la información más relevante para facilitar una visualización clara y enfocada.
 
-Por otro lado, puede navegar por los nodos relacionados con el actual pulsando sobre el nodo deseado en la sección "Related nodo".
+Por otro lado, puede navegar por los nodos relacionados con el actual pulsando sobre el nodo deseado en la sección "Related node".
 
 
 
