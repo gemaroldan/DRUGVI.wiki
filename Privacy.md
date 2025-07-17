@@ -10,6 +10,7 @@ forma clara y accesible toda la información relacionada con el tratamiento de d
  * tratamiento de datos.
  * resumen: sintetiza los puntos clave del marco normativo.
 
+![DRUGVI privacy](./images/privacy.png)
 
 
 [< Previous](./DiseaseMap 'DiseaseMap') | [> Next](./About 'About')
