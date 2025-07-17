@@ -14,7 +14,7 @@ Table of contents:
    
    2.2 [Results](./Pathways#Results)
 
-3. [Selected node](./SelectedNode)
+3. [Selected node](./Selected-Node)
         
 4. [Disease Map](./DiseaseMap)
 
