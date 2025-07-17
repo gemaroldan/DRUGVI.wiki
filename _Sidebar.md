@@ -6,7 +6,7 @@ Table of contents:
 
 1. [Introduction](./Introducction)
 
-   1.1 [Structure](./Introducction#Estructure)
+   1.1 [Structure](./Introducction#Structure)
      
 2. [Pathways](./Pathways)
 
