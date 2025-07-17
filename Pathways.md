@@ -32,6 +32,9 @@ Una vez cargada la ruta, el usuario puede:
 - **Consultar información detallada** de cada nodo (nombre del gen, función, enlaces externos).
 - **Resaltar genes seleccionado** con interacciones farmacológicas conocidas.
 
+## Filters
+
+## Result
 
 ### Ejemplo de uso
 
