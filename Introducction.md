@@ -8,7 +8,7 @@ reposicionamiento de fármacos llamado DRUGVI usa este enlace web [link](http://
 ![DRUGVI start](./images/ini.png)
 
 
-## Estructure
+## Structure
 
 ### Estructura de la web
 
