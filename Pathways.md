@@ -32,20 +32,38 @@ Una vez cargada la ruta, el usuario puede:
 - **Consultar información detallada** de cada nodo (nombre del gen, función, enlaces externos).
 - **Resaltar genes seleccionado** con interacciones farmacológicas conocidas.
 
-## Filters
-
-## Result
-
 ### Ejemplo de uso
 
 1. Buscar la ruta **"PI3K-Akt signaling pathway"** (`hsa04151`).
 2. Visualizar el grafo y ubicar genes como **AKT1**, **PIK3CA**, **MTOR**.
 3. Identificar, mediante colores o iconos, los genes o metabolitos.
+
+## Filters
+
+El visualizador incorpora distintos filtros para facilitar el análisis de las rutas cargadas. Estos filtros permiten enfocar la visualización según criterios biológicos o funcionales:
+
+- **Genes efectores**: al cargar una ruta, se aplica por defecto un filtro que muestra únicamente los **nodos efectores**. Estos corresponden a los genes o proteínas situados al final de la cascada de señalización, responsables de ejecutar la respuesta celular. Este filtro resalta los puntos de salida funcional de la ruta, permitiendo al usuario enfocarse en los posibles efectores biológicos o clínicamente relevantes.
+
+- **Inicio de genes efectores**:  este filtro permite visualizar solo los nodos que actúan como punto de entrada hacia los nodos efectores. Representan los elementos upstream clave cuya activación conduce directamente a una respuesta celular determinada.Este filtro se carga únicamente con los genes de entrada correspodiente al gen efector seleccionado.
+
+
+
+## Result
+
+### Ejemplo de uso
+A partir de la ruta de señalización utiliza, realiza los siguientes pasos:
+
 4. Selección del nodo efecto muestra todos los caminos desde todos los inicios posibles al nodo seleccionado (nodo final).
+
+![DRUGVI pathways_effector_gene](./images/pathways_effector_gene.png)
+
+
 5. Selección del inicio del nodo efecto muestra el camino desde el nodo inicial seleccionado al nodo efector seleccionado (nodo final). 
 
+![DRUGVI pathways_ini_effector_gene](./images/pathways_ini_effector_gene.png)
 
-### Notas adicionales
+
+# Notas adicionales
 
 - Las rutas pueden tardar unos segundos en cargarse por la complejidad del grafo.
 - Algunos genes pueden estar implicados en múltiples rutas; esta relación puede explorarse desde el nodo correspondiente.
