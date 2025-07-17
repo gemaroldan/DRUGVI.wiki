@@ -2,6 +2,10 @@
 
 Para ver la información de un nodo, selecciona dentro del gráfico el nodo deseado. Éste se marcará y en el panel izquierdo muestra la información relevante a ese nodo.
 
+
+![DRUGVI detalle](./images/detalle.png)
+
+
 Dispone de una x junto al nombre del nodo, para desmarcarlo como seleccionado.
 
 
