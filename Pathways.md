@@ -1,4 +1,4 @@
-# Visualización de Rutas de Señalización (Pathways)
+# Rutas de Señalización (Pathways)
 
 El visualizador permite explorar rutas de señalización celular a partir de los datos proporcionados por **KEGG PATHWAY**, una base de datos biomédica que recopila información estructurada sobre procesos moleculares en células humanas.
 
