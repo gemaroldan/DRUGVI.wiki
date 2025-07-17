@@ -6,7 +6,7 @@ Table of contents:
 
 1. [Introduction](./Introducction)
 
-   1.1 [DRUGVI structure](./Introducction#structure)
+   1.1 [Structure](./Introducction#Estructure)
      
 2. [Pathways](./Pathways)
 
