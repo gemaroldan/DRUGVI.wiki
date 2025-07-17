@@ -18,10 +18,6 @@ Table of contents:
         
 4. [Disease Map](./DiseaseMap)
 
-   4.1 [Filters](./DiseaseMap#Filters)
-   
-   4.2 [Results](./DiseaseMap#Results)
-
 5. [Privacy And Data Protection](./Privacy)
 
 6. [About](./About)
