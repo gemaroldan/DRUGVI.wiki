@@ -21,6 +21,9 @@ Para la representación de estas rutas se ha utilizado la base de datos **KEGG P
 2. Selecciona una ruta del listado desplegable o utiliza el buscador por nombre o ID (`hsaXXXXX`).
 3. La ruta será cargada como un grafo interactivo.
 
+![DRUGVI pathways](./images/pathways.png)
+
+
 ### Interacción con la ruta
 
 Una vez cargada la ruta, el usuario puede:
