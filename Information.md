@@ -1,4 +1,10 @@
-Muestra el enalce para acceder a la documentación, al codigo en github y cómo se debe citar las fuentes utilizadas.
+Displays the link to access the documentation, the GitHub code, and instructions on how to cite the sources used.
+
+
+
+
+
+
 
 
 ![DRUGVI information](./images/information.png)
