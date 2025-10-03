@@ -69,4 +69,4 @@ From the signaling pathway, perform the following steps:
 This module is designed to facilitate functional analysis and hypothesis generation for drug discovery and repurposing.
 
 
-[< Previous](./Introducction 'Introducction') | [> Next](./SelectedNode 'SelectedNode')
+[< Previous](./Introducction 'Introducction') | [> Next](./SelectedNode 'Selected-Node')
