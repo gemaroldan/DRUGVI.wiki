@@ -8,7 +8,7 @@ The application includes 3 manuals.
 * [User manual](./Introducction) 
 * [Installation manual](./Install)
 * [Data upload manual](./Upload)
-* ![PowerPoint presentation](./images/TFM_DRUGVI_v0r6.pdf)
+* [PowerPoint presentation](./images/TFM_DRUGVI_v0r6.pdf)
 
 The first screen displayed when launching the visualizer is shown below:
 
