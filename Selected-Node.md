@@ -1,18 +1,11 @@
-# Detalle del nodo seleccionado
+# Selected Node Details
 
-Para ver la información de un nodo, selecciona dentro del gráfico el nodo deseado. Éste se marcará y en el panel izquierdo muestra la información relevante a ese nodo.
-
+To view the information of a node, select the desired node within the graph. It will be highlighted, and the left panel will display relevant information about that node.
 
 ![DRUGVI detalle](./images/detalle.png)
 
+There is an "x" next to the node name to deselect it.
 
-Dispone de una x junto al nombre del nodo, para desmarcarlo como seleccionado.
+The application collects information from various biomedical databases. For each node in the graph, **direct links to these databases using their identifiers** are provided, allowing the user to access complementary and detailed information. Only the most relevant information has been retained to ensure a clear and focused visualization.
 
-
-La aplicación recopila información procedente de diversas bases de datos biomédicas. Para cada nodo del grafo, se muestran **enlaces directos a dichas bases de datos mediante sus identificadores**, lo que permite al usuario acceder a información complementaria y detallada. Solo se ha conservado la información más relevante para facilitar una visualización clara y enfocada.
-
-Por otro lado, puede navegar por los nodos relacionados con el actual pulsando sobre el nodo deseado en la sección "Related node".
-
-
-
-[< Previous](./Pathways 'Pathways') | [> Next](./DiseaseMap 'DiseaseMap')
+Additionally, you can navigate through nodes related to the current one by clicking on the desired node i
