@@ -1,4 +1,4 @@
-# Visualizer for Drug Discovery and Repositioning"
+# Visualizer for Drug Discovery and Repositioning
 
 Welcome to the user manual of the Visualizer for Drug Discovery and Repositioning, called DRUGVI.
 
