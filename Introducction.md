@@ -1,24 +1,23 @@
-El visualizador ha sido diseñado como una herramienta de apoyo a investigadores, estudiantes o profesionales del ámbito biomédico que necesitan entender mejor las conexiones entre moléculas, genes y enfermedades. Gracias a una interfaz intuitiva y funciones de exploración interactiva, se convierte en un aliado para el descubrimiento y la reutilización de compuestos terapéuticos.
+The visualizer has been designed as a support tool for researchers, students, and professionals in the biomedical field who need to better understand the connections between molecules, genes, and diseases. Thanks to its intuitive interface and interactive exploration features, it becomes a valuable ally for drug discovery and therapeutic compound repurposing.
 
-Para empezar a usar el Visualizador para el descubrimiento y el 
-reposicionamiento de fármacos llamado DRUGVI usa este enlace web [link](http://10.243.150.40:3000/) **(*)**. 
+To start using the Visualizer for Drug Discovery and Repositioning, called DRUGVI, use this web  [link](http://10.243.150.40:3000/) **(*)**. 
 
-**(*) Nota: Link pendiente de publicar.**
+**(*) Note: Link pending publication.**
 
 ![DRUGVI start](./images/ini.png)
 
 
 ## Structure
 
-### Estructura de la web
+### Website Structure
 
-En la primera página puedes ver un menú principal (1) y un botón "?" (2) para más información y la pantalla central (3) donde se muestra la información.
+On the first page, you can see a main menu (1), a "?" button (2) for more information, and the central screen (3) where the information is displayed.
 
 ![DRUGVI number](./images/ini_number.png)
 
 ### Arquitecture
 
-DRUGVI tiene la siguiente estructura:
+DRUGVI has the following structure:
 
 ![DRUGVI Arquitecture software](./images/arquitecture.png)
 
