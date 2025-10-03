@@ -1,21 +1,15 @@
-# Rutas de Enfermedades (Disease Map)
+# Disease Pathways (Disease Map)
 
-La aplicación incluye un módulo específico para la visualización de **rutas de enfermedades**, que muestra los **circuitos de señalización conocidos asociados a una patología** determinada.
+The application includes a specific module for visualizing **disease pathways**, which shows the **known signaling circuits associated with a particular pathology**.
 
-Para enfermedades poco caracterizadas, como muchas **enfermedades raras**, se utiliza un enfoque computacional basado en **DREMXL**, una herramienta que permite inferir la probabilidad de que un circuito funcional pertenezca a una ruta de enfermedad. Esto es especialmente útil en contextos donde los mapas de señalización no están claramente definidos en las bases de datos actuales.
+For poorly characterized diseases, such as many **rare diseases**, a computational approach based on **DREMXL** is used. This tool allows inferring the probability that a functional circuit belongs to a disease pathway. This is especially useful in contexts where signaling maps are not clearly defined in current databases.
 
-El objetivo principal de este módulo es:
+The main objectives of this module are:
 
-- **Identificar los genes implicados** en enfermedades con rutas incompletas o poco descritas.
-- **Explorar posibles dianas terapéuticas** vinculadas a estos genes.
-- **Sugerir compuestos** que podrían ser utilizados en estrategias de reposicionamiento farmacológico.
+- **Identify genes involved** in diseases with incomplete or poorly described pathways.
+- **Explore potential therapeutic targets** linked to these genes.
+- **Suggest compounds** that could be used in drug repurposing strategies.
 
-Esta funcionalidad constituye una **primera aproximación exploratoria**. Se presenta como una herramienta inicial que servirá de base para desarrollos futuros más completos, incorporando nuevas fuentes de datos y modelos más precisos.
+This functionality constitutes an **initial exploratory approach**. It serves as a starting tool that will form the basis for more comprehensive future developments, incorporating new data sources and more precise models.
 
 ![DRUGVI disease-map](./images/disease-map.png)
-
-
-
-
-
-[< Previous](./SelectedNode 'SelectedNode') | [> Next](./Privacy 'Privacy And Data Protection')
