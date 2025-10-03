@@ -1,4 +1,6 @@
-Muestra información relativa a la herramienta, qué información utiliza y con qué lenguaje se ha relaizado.
+Displays information about the tool, the data it uses, and the programming language in which it was developed.
+
+
 
 
 ![DRUGVI about](./images/about.png)
