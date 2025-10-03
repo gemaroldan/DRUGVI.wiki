@@ -45,7 +45,7 @@ The visualizer includes several filters to facilitate the analysis of loaded pat
 
 - **Effector gene starts**: this filter allows visualizing only the nodes that act as entry points toward the effector nodes. They represent key upstream elements whose activation directly leads to a specific cellular response. This filter is loaded only with the entry genes corresponding to the selected effector gene.
 
-## Result
+## Results
 
 ### Example of use
 From the signaling pathway, perform the following steps:
