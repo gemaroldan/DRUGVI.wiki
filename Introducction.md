@@ -1,7 +1,7 @@
 El visualizador ha sido diseñado como una herramienta de apoyo a investigadores, estudiantes o profesionales del ámbito biomédico que necesitan entender mejor las conexiones entre moléculas, genes y enfermedades. Gracias a una interfaz intuitiva y funciones de exploración interactiva, se convierte en un aliado para el descubrimiento y la reutilización de compuestos terapéuticos.
 
 Para empezar a usar el Visualizador para el descubrimiento y el 
-reposicionamiento de fármacos llamado DRUGVI usa este enlace web [link](http://192.168.150.40:3000/) **(*)**. 
+reposicionamiento de fármacos llamado DRUGVI usa este enlace web [link](http://[192.168.150.40:3000](http://10.243.150.40:3000/)/) **(*)**. 
 
 **(*) Nota: Link pendiente de publicar.**
 
