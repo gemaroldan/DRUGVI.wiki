@@ -2,7 +2,9 @@
 
 To view the information of a node, select the desired node within the graph. It will be highlighted, and the left panel will display relevant information about that node.
 
-![DRUGVI detalle](./images/detalle.png)
+![DRUGVI detalle](./images/detail_1.png)
+
+![DRUGVI detalle](./images/detail_2.png)
 
 There is an "x" next to the node name to deselect it.
 
