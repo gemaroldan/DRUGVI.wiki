@@ -48,7 +48,7 @@ Resumen de enlaces:
 
 ![DRUGVI base de datos](./images/database.png)
 
-![DRUGVI base de datos](./images/database_1.png)
+![DRUGVI base de datos](./images/database_2.png)
 
 
 
