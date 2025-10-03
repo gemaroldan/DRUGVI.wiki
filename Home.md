@@ -1,17 +1,16 @@
-# Visualizador para el Descubrimiento y Reposicionamiento de Fármacos
+# Visualizer for Drug Discovery and Repositioning"
 
-Bienvenido al manual de usuario del Visualizador para el Descubrimiento y Reposicionamiento de Fármacos llamado DRUGVI. 
+Welcome to the user manual of the Visualizer for Drug Discovery and Repositioning, called DRUGVI.
 
-Esta herramienta permite explorar interactivamente relaciones entre compuestos, genes, enfermedades y otros datos biomédicos, facilitando tareas de análisis y descubrimiento en investigación farmacéutica.
+This tool allows you to interactively explore relationships between compounds, genes, diseases, and other biomedical data, facilitating analysis and discovery tasks in pharmaceutical research.
 
-La aplicación dispone de 3 manuales
+The application includes 3 manuals.
 * [User manual](./Introducction) 
 * [Installation manual](./Install)
 * [Data upload manual](./Upload)
 
 
-A continuación, se muestra la primera pantalla que aparece al iniciar el visualizador:
-
+The first screen displayed when launching the visualizer is shown below:
 
 ![DRUGVI start](./images/ini.png)
 
