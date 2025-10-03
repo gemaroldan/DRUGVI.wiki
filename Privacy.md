@@ -11,5 +11,6 @@ The application includes a dedicated page for the regulatory framework, which cl
 
 ![DRUGVI privacy](./images/privacy.png)
 
+![DRUGVI privacy](./images/data_operation.png)
 
 [< Previous](./DiseaseMap 'DiseaseMap') | [> Next](./About 'About')
