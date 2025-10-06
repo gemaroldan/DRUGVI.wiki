@@ -1,6 +1,7 @@
 # Visualizer for Drug Discovery and Repositioning - DRUGVI
 
 Welcome to the user manual of the Visualizer for Drug Discovery and Repositioning, called DRUGVI.
+
 Keywords:
   - **D**iscovery
   - **R**epositioning
