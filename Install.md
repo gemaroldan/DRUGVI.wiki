@@ -1,7 +1,7 @@
-## Variables de Entorno y Configuración
+## Environment Variables and Configuration
 
-### Archivo .env
-Para ejecutar correctamente el sistema, crea un archivo .env en la raíz del proyecto con las siguientes variables:
+### .env File
+To run the system correctly, create a `.env` file in the root of the project with the following variables:
 
 <pre>
 #name container
@@ -30,12 +30,12 @@ NETWORK_NAME=drugvi-network
 LOG_LEVEL=DEBUG
 </pre>
 
-Asegúrate de no dejar valores vacíos en producción. 
+Make sure not to leave empty values in production.
 
-### Despliegue y Dockerización
+### Deployment and Dockerization
 
-Para facilitar la instalación se ha utilizado docker compose. En el fichero **docker-compose.yml** levanta la aplicación web, los servicios web, la base de datos, monta los volúmenes para persistencia de datos y código y gestiona redes internas.
-
+To simplify installation, **Docker Compose** has been used.  
+The **docker-compose.yml** file launches the web application, web services, and the database, mounts volumes for data and code persistence, and manages internal networks.
 <pre>
 #version: '3.9'
 
@@ -120,25 +120,27 @@ networks:
 
 
 
-### Levantar la Aplicación
-Para levantar el sistema completo con Docker, ejecuta el siguiente comando desde la raíz del proyecto:
+### Starting the Application
+To start the complete system with Docker, run the following command from the root of the project:
 ~~~
 # Compile and mount app
 docker compose up --build
-~~~~
-Esto construirá la imagen, instalará las dependencias necesarias y lanzará los servicios de la aplicación y neo4j. Una vez desarrollada por completo la aplicación se puede crear una imagen y publicarla en Docker Hub. 
+~~~
+This will build the image, install the necessary dependencies, and launch the application and Neo4j services.  
+Once the application is fully developed, you can create an image and publish it on Docker Hub.
 
-### Comprobación de que la aplicación funciona correctamente
+### Verifying the Application Works Correctly
 
-Una vez desplegada la aplicación, por defecto, la API se configura para recibir peticiones en el puerto 5000, mostrando la interfaz de servicio correspondiente. 
+Once the application is deployed, by default, the API is configured to receive requests on port **5000**, displaying the corresponding service interface.
 
-La interfaz web, por su parte, se ejecuta en el puerto 3000, accesible a través del navegador para el usuario final. 
+The web interface runs on port **3000**, accessible via the browser for the end user.
 
-En cuanto a la base de datos Neo4j, su visor web 7474 solo estará disponible de forma local y no será accesible desde el exterior, ya que únicamente se publican hacia el exterior los servicios de la API y la web. Esto garantiza una capa adicional de seguridad, limitando el acceso directo a la base de datos y protegiendo la integridad de la información.
+As for the **Neo4j** database, its **7474 web viewer** will only be available locally and not accessible from outside, since only the API and web services are exposed externally.  
+This ensures an additional security layer, limiting direct access to the database and protecting data integrity.
 
-Resumen de enlaces:
+**Summary of links:**
 
-* Interfaz Web: [http://[IP_PUBLICA]:3000](http://[IP_PUBLICA]:3000)
+* Web Interface: [http://[IP_PUBLICA]:3000](http://[IP_PUBLICA]:3000)
 
 ![DRUGVI interfaz](././images/ini.png)
 
@@ -147,7 +149,7 @@ Resumen de enlaces:
 
 ![DRUGVI api](./images/api.png)
 
-* Base de datos: [http://[IP_PRIVADA]:7474/browser/](http://[IP_PRIVADA]:7474/browser/)
+* Database: [http://[IP_PRIVADA]:7474/browser/](http://[IP_PRIVADA]:7474/browser/)
 
 ![DRUGVI base de datos](./images/database.png)
 
