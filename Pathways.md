@@ -63,6 +63,7 @@ From the signaling pathway, perform the following steps:
 - Pathways may take a few seconds to load due to the complexity of the graph.
 - Some genes may be involved in multiple pathways; this relationship can be explored from the corresponding node.
 - Node details include cross-referenced information with drug databases.
+- The metabolites are represented by circles.
 
 ---
 
