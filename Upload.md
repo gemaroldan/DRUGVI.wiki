@@ -8,7 +8,7 @@ $ python cli/main.py --help
 
 
 ### Pathways
-Comandos para realizar la carga de caminos de señalización.
+Commands to Load Signaling Pathways
 ~~~
 # Load default pathways
 $ python cli/main.py load-pathway
@@ -29,8 +29,7 @@ $ python cli/main.py load pathway \
 ~~~
 
 ### Ciruits
-Comandos para realizar la subida a la Base de datos de los circuitos.
-
+Commands to Upload Circuits to the Database.
 ~~~
 # Load default circuits
 $ python cli/main.py load-circuit
