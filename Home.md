@@ -15,3 +15,8 @@ The first screen displayed when launching the visualizer is shown below:
 ![DRUGVI start](./images/ini.png)
 
 
+### Acknowledgements
+
+We would like to thank the [**Department of Computational Medicine**](https://github.com/babelomics) (Hospital Virgen del Rocío, Sevilla) for their support, and especially [**Kinza Rian**](https://github.com/kinzaR) and [**Carlos Loucera**](https://github.com/[loucerac](https://github.com/loucerac)) for their contributions.
+
+
